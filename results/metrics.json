@@ -1,0 +1,352 @@
+{
+  "data": "synthetic (seeded generator, see src/greenlight/data.py)",
+  "data_note": "All CI history here is synthetic (seeded generator in src/greenlight/data.py). Metrics show the method works on data with realistic structure; they are not measurements from a real repository.",
+  "seed": 42,
+  "n_commits": 700,
+  "n_tests": 500,
+  "n_train_commits": 489,
+  "n_test_commits": 211,
+  "n_test_pairs": 105500,
+  "train_failure_rate": 0.0274,
+  "test_failure_rate": 0.0261,
+  "selected_model": "hist_gradient_boosting",
+  "models": {
+    "logistic_regression": {
+      "validation": {
+        "roc_auc": 0.8264,
+        "pr_auc": 0.119,
+        "brier": 0.1454
+      },
+      "held_out": {
+        "roc_auc": 0.8326,
+        "pr_auc": 0.1204,
+        "brier": 0.1441
+      }
+    },
+    "random_forest": {
+      "validation": {
+        "roc_auc": 0.8209,
+        "pr_auc": 0.1144,
+        "brier": 0.0862
+      },
+      "held_out": {
+        "roc_auc": 0.8269,
+        "pr_auc": 0.1075,
+        "brier": 0.0844
+      }
+    },
+    "hist_gradient_boosting": {
+      "validation": {
+        "roc_auc": 0.8304,
+        "pr_auc": 0.1206,
+        "brier": 0.025
+      },
+      "held_out": {
+        "roc_auc": 0.8339,
+        "pr_auc": 0.1186,
+        "brier": 0.0238
+      }
+    }
+  },
+  "policies": [
+    {
+      "policy": "greenlight",
+      "budget_frac": 0.1,
+      "failure_recall": 0.6471,
+      "failures_captured": 1784,
+      "failures_total": 2757,
+      "mean_time_frac_used": 0.1,
+      "commit_catch_rate": 0.9953,
+      "mean_escaped_failures_per_commit": 4.611
+    },
+    {
+      "policy": "changed_files",
+      "budget_frac": 0.1,
+      "failure_recall": 0.3917,
+      "failures_captured": 1080,
+      "failures_total": 2757,
+      "mean_time_frac_used": 0.1,
+      "commit_catch_rate": 0.981,
+      "mean_escaped_failures_per_commit": 7.948
+    },
+    {
+      "policy": "recently_failed",
+      "budget_frac": 0.1,
+      "failure_recall": 0.3312,
+      "failures_captured": 913,
+      "failures_total": 2757,
+      "mean_time_frac_used": 0.1,
+      "commit_catch_rate": 0.9905,
+      "mean_escaped_failures_per_commit": 8.739
+    },
+    {
+      "policy": "random",
+      "budget_frac": 0.1,
+      "failure_recall": 0.1222,
+      "failures_captured": 337,
+      "failures_total": 2757,
+      "mean_time_frac_used": 0.1,
+      "commit_catch_rate": 0.7915,
+      "mean_escaped_failures_per_commit": 11.469
+    },
+    {
+      "policy": "greenlight",
+      "budget_frac": 0.2,
+      "failure_recall": 0.8067,
+      "failures_captured": 2224,
+      "failures_total": 2757,
+      "mean_time_frac_used": 0.1999,
+      "commit_catch_rate": 1.0,
+      "mean_escaped_failures_per_commit": 2.526
+    },
+    {
+      "policy": "changed_files",
+      "budget_frac": 0.2,
+      "failure_recall": 0.6445,
+      "failures_captured": 1777,
+      "failures_total": 2757,
+      "mean_time_frac_used": 0.2,
+      "commit_catch_rate": 1.0,
+      "mean_escaped_failures_per_commit": 4.645
+    },
+    {
+      "policy": "recently_failed",
+      "budget_frac": 0.2,
+      "failure_recall": 0.4603,
+      "failures_captured": 1269,
+      "failures_total": 2757,
+      "mean_time_frac_used": 0.2,
+      "commit_catch_rate": 0.9953,
+      "mean_escaped_failures_per_commit": 7.052
+    },
+    {
+      "policy": "random",
+      "budget_frac": 0.2,
+      "failure_recall": 0.2223,
+      "failures_captured": 613,
+      "failures_total": 2757,
+      "mean_time_frac_used": 0.2,
+      "commit_catch_rate": 0.9289,
+      "mean_escaped_failures_per_commit": 10.161
+    },
+    {
+      "policy": "greenlight",
+      "budget_frac": 0.3,
+      "failure_recall": 0.8723,
+      "failures_captured": 2405,
+      "failures_total": 2757,
+      "mean_time_frac_used": 0.2998,
+      "commit_catch_rate": 1.0,
+      "mean_escaped_failures_per_commit": 1.668
+    },
+    {
+      "policy": "changed_files",
+      "budget_frac": 0.3,
+      "failure_recall": 0.7766,
+      "failures_captured": 2141,
+      "failures_total": 2757,
+      "mean_time_frac_used": 0.3,
+      "commit_catch_rate": 1.0,
+      "mean_escaped_failures_per_commit": 2.919
+    },
+    {
+      "policy": "recently_failed",
+      "budget_frac": 0.3,
+      "failure_recall": 0.5658,
+      "failures_captured": 1560,
+      "failures_total": 2757,
+      "mean_time_frac_used": 0.3,
+      "commit_catch_rate": 1.0,
+      "mean_escaped_failures_per_commit": 5.673
+    },
+    {
+      "policy": "random",
+      "budget_frac": 0.3,
+      "failure_recall": 0.3206,
+      "failures_captured": 884,
+      "failures_total": 2757,
+      "mean_time_frac_used": 0.3,
+      "commit_catch_rate": 0.9668,
+      "mean_escaped_failures_per_commit": 8.877
+    },
+    {
+      "policy": "greenlight_fallback",
+      "budget_frac": 0.2,
+      "failure_recall": 0.807,
+      "failures_captured": 2225,
+      "failures_total": 2757,
+      "mean_time_frac_used": 0.2002,
+      "commit_catch_rate": 1.0,
+      "mean_escaped_failures_per_commit": 2.521
+    },
+    {
+      "policy": "run_all",
+      "budget_frac": 1.0,
+      "failure_recall": 1.0,
+      "failures_captured": 2757,
+      "failures_total": 2757,
+      "mean_time_frac_used": 1.0,
+      "commit_catch_rate": 1.0,
+      "mean_escaped_failures_per_commit": 0.0
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "test_failure_rate_all",
+      "pr_auc_drop": 0.0278
+    },
+    {
+      "feature": "covers_changed_file",
+      "pr_auc_drop": 0.0166
+    },
+    {
+      "feature": "test_flakiness_estimate",
+      "pr_auc_drop": 0.0156
+    },
+    {
+      "feature": "author_experience_years",
+      "pr_auc_drop": 0.005
+    },
+    {
+      "feature": "covers_changed_module",
+      "pr_auc_drop": 0.0046
+    },
+    {
+      "feature": "module_recent_failure_rate",
+      "pr_auc_drop": 0.0038
+    },
+    {
+      "feature": "test_recent_failure_rate",
+      "pr_auc_drop": 0.0038
+    },
+    {
+      "feature": "frac_of_coverage_changed",
+      "pr_auc_drop": 0.0036
+    },
+    {
+      "feature": "runs_since_last_failure",
+      "pr_auc_drop": 0.0035
+    },
+    {
+      "feature": "commit_hour",
+      "pr_auc_drop": 0.0015
+    },
+    {
+      "feature": "log_churn_lines",
+      "pr_auc_drop": 0.0014
+    },
+    {
+      "feature": "n_modules_covered",
+      "pr_auc_drop": 0.0006
+    },
+    {
+      "feature": "log_duration_s",
+      "pr_auc_drop": 0.0002
+    },
+    {
+      "feature": "n_files_changed",
+      "pr_auc_drop": 0.0001
+    },
+    {
+      "feature": "is_weekend",
+      "pr_auc_drop": 0.0001
+    },
+    {
+      "feature": "last_run_failed",
+      "pr_auc_drop": 0.0
+    },
+    {
+      "feature": "n_changed_files_covered",
+      "pr_auc_drop": -0.0001
+    },
+    {
+      "feature": "test_age_days",
+      "pr_auc_drop": -0.0006
+    },
+    {
+      "feature": "author_recent_failure_rate",
+      "pr_auc_drop": -0.0011
+    },
+    {
+      "feature": "coverage_size_files",
+      "pr_auc_drop": -0.0021
+    }
+  ],
+  "quarantine": [
+    {
+      "test_id": 114,
+      "flakiness_estimate": 0.1615,
+      "runs": 700
+    },
+    {
+      "test_id": 111,
+      "flakiness_estimate": 0.1537,
+      "runs": 700
+    },
+    {
+      "test_id": 33,
+      "flakiness_estimate": 0.1498,
+      "runs": 700
+    },
+    {
+      "test_id": 48,
+      "flakiness_estimate": 0.1467,
+      "runs": 700
+    },
+    {
+      "test_id": 252,
+      "flakiness_estimate": 0.1431,
+      "runs": 700
+    },
+    {
+      "test_id": 295,
+      "flakiness_estimate": 0.1387,
+      "runs": 700
+    },
+    {
+      "test_id": 278,
+      "flakiness_estimate": 0.1366,
+      "runs": 700
+    },
+    {
+      "test_id": 155,
+      "flakiness_estimate": 0.1355,
+      "runs": 700
+    },
+    {
+      "test_id": 330,
+      "flakiness_estimate": 0.1354,
+      "runs": 700
+    },
+    {
+      "test_id": 393,
+      "flakiness_estimate": 0.1351,
+      "runs": 700
+    },
+    {
+      "test_id": 150,
+      "flakiness_estimate": 0.1336,
+      "runs": 700
+    },
+    {
+      "test_id": 147,
+      "flakiness_estimate": 0.1321,
+      "runs": 700
+    },
+    {
+      "test_id": 409,
+      "flakiness_estimate": 0.1283,
+      "runs": 700
+    },
+    {
+      "test_id": 31,
+      "flakiness_estimate": 0.1258,
+      "runs": 700
+    },
+    {
+      "test_id": 420,
+      "flakiness_estimate": 0.1248,
+      "runs": 700
+    }
+  ]
+}
